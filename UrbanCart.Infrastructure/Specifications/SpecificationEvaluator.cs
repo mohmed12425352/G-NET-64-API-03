@@ -8,7 +8,7 @@ namespace UrbanCart.Infrastructure.Specifications
     {
         public static IQueryable<TEntity> CreateQuery<TEntity, TKey>(IQueryable<TEntity> inputQuery, ISpecifications<TEntity, TKey> specifications) where TEntity : BaseEntity<TKey>
         {
-            var query = inputQuery;
+            var query = inputQuery.AsNoTracking();
 
             if (specifications.Criteria is not null)
                 query = query.Where(specifications.Criteria);
