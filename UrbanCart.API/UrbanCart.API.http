@@ -1,0 +1,4 @@
+@UrbanCart.API_HostAddress = http://localhost:5102
+
+GET {{UrbanCart.API_HostAddress}}/api/products
+Accept: application/json
